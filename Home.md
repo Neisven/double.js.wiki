@@ -30,7 +30,7 @@ bot.command({
 
 bot.command({
   name: "clear",
-  code: `$sendMessage[Удалено \`$clear[$message;yes]\`]`
+  code: `$sendMessage[deleted:  \`$clear[$message;yes]\`]`
 });
 
 bot.command({
